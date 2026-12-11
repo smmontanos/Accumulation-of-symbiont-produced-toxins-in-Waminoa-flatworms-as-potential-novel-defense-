@@ -1,2 +1,2 @@
-# Accumulation-of-symbiont-produced-toxins-in-Waminoa-flatworms-as-potential-novel-defense-
-This code contain the resulting graphs of the Toxic effects of symbiotic Waminoa extracts on Artemia shrimps experiment and supplementary graphs.
+# Symbiont produced toxins in Waminoa flatworms as potential novel defense
+This code contains the raw files and code of the resulting graphs for this paper. Folder data contains the files necessary for reproduction of the code. The folder scripts has the code for figure 1 Toxic effects of symbiotic Waminoa extracts on Artemia shrimps experiment, the code for the quantification of PKS domains figure S2.C and the code for supplementary figure S1.
